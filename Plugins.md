@@ -12,7 +12,7 @@
       if (frame.hands[0]){
         console.log("The first hand is" + hand.open);
       }
-  })
+    })
 </script>
 ```
 
