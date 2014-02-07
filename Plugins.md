@@ -6,8 +6,8 @@
 <script src="leap.handOpen.js"></script>
 <script type="text/javascript">
   new Leap.Controller()
-    .use('handOpen');
-    .connect();
+    .use('handOpen')
+    .connect()
     .on('frame', function(frame){
     if (frame.hands[0]){
       console.log("The first hand is" + hand.open);
