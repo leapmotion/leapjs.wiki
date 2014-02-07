@@ -1,4 +1,3 @@
-
 ### Usage
 
 ```html
@@ -6,10 +5,10 @@
 <script src="leap.js"></script>
 <script src="leap.handOpen.js"></script>
 <script type="text/javascript">
-  var controller = new Leap.Controller()
-  controller.use('handOpen');
-  controller.connect();
-  controller.on('frame', function(frame){
+  new Leap.Controller()
+    .use('handOpen');
+    .connect();
+    .on('frame', function(frame){
     if (frame.hands[0]){
       console.log("The first hand is" + hand.open);
     }
