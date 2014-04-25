@@ -1,1 +1,4 @@
-Welcome to the leapjs wiki!
+[Plugins](Plugins)
+[Protocol](Protocol)
+[Compatability](Compatability)
+[Troubleshooting](Troubleshooting)
