@@ -1,5 +1,3 @@
-## Troubleshooting
-
 You may encounter a problem with an error message including `SELF_SIGNED_CERT_IN_CHAIN`.
 This is often a result of changes in OSX's security system; try reinstalling Node.js.
 
