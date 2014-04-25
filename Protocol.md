@@ -1,5 +1,3 @@
-# Websocket protocol for communicating with `leapd`
-
 The Leap Motion controller provides a protocol for communicating high-level
 hand data to applications using Websockets. This document outlines the usage
 of this protocol.
