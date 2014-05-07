@@ -1,0 +1,2 @@
+[LeapJS Developers](https://developer.leapmotion.com/leapjs/) | [API Docs](https://developer.leapmotion.com/documentation/javascript/api/Leap_Classes.html) | 
+[Plugins](https://github.com/leapmotion/leapjs-plugins)
