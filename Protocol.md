@@ -36,7 +36,8 @@ described in a specific documentation sheet.
   * Version 2: accessed by '/v2.json
   * Version 3: accessed by '/v3.json'
   * Version 4: accessed by '/v4.json'
-  * Version 5: accessed by '/v5.json' -- the current (as of January 2014) latest protocol. adds 'deviceEvent's
+  * Version 5: accessed by '/v5.json' deviceEvents (streamingStart/streamingStop, etc)
+  * Version 6: accessed by '/v6.json' skeletal tracking
 
 When you send this first message, you get back a single JSON object echoing
 the version that the leapd will be using in its communications with your
