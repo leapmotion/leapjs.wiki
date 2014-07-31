@@ -27,6 +27,21 @@ versions available. The requested version is encoded in the URI used to conenct.
 The current URL format is `/{version number}.{format}`. The only supported format
 is `json`.
 
+
+#### SSL
+
+As of LeapJS 0.6.2 and Leap Service 2.0.6, Leap supports connection over Secure Websockets.  
+
+On start, the Leap Motion control panel installs a self-signed root certificate called "Leap Motion Local Certificate".  Both browsers and the Leap service have access to this certificate, allowing secure communication.
+
+LeapJS will automatically detect https websites, and attempt to connect to the Leap Service over wss:// port 6436.  This will fail for any users with earlier versions of the Leap Service, and LeapJS will attempt once to connect over an unsecure port as a fallback.
+
+To test the validity of an installed certificate, connect to https://127.0.0.1:6436.  Chrome or firefox will throw an error here for invalid certificates, or render a blank white page (with green lock icon) on success.  Currently, browsers have poor support for checking certificate validity over wss:// directly.
+
+![https://s3.amazonaws.com/uploads.hipchat.com/28703/497504/mgCvgqAAHYcA11A/Screenshot%202014-07-31%2011.39.20.png](https://s3.amazonaws.com/uploads.hipchat.com/28703/497504/mgCvgqAAHYcA11A/Screenshot%202014-07-31%2011.39.20.png)
+
+To confirm the SSL is working in the wild, visit our test page over a secure connection: [https://leapmotion.github.io/leapjs/examples/dumper.html](https://leapmotion.github.io/leapjs/examples/dumper.html)
+
 #### Currently supported protocols
 
 As of now (November 2013) the following protocols are supported. Each is
