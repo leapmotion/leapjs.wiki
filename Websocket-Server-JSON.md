@@ -4,7 +4,6 @@ Leap Motion WebSocket server
 The Leap Motion service/daemon provides a WebSocket server listening to port 6347 on the localhost domain. The server provides tracking data in the form of JSON formated messages.
 
 Connecting to the WebSocket server
-+++++++++++++++++++++++++++++++++++
 
 ```javascript
 
