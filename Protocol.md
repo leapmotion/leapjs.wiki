@@ -22,7 +22,7 @@ browsers.
 
 The data sent by the websocket server is versioned. As new fields and features
 are added, the version of data sent gets incremented. Currently there are four
-versions available. The requested version is encoded in the URI used to conenct.
+versions available. The requested version is encoded in the URI used to connect.
 
 The current URL format is `/{version number}.{format}`. The only supported format
 is `json`.
@@ -36,7 +36,7 @@ On start, the Leap Motion control panel installs a self-signed root certificate 
 
 LeapJS will automatically detect https websites, and attempt to connect to the Leap Service over wss:// port 6436.  This will fail for any users with earlier versions of the Leap Service, and LeapJS will attempt once to connect over an unsecure port as a fallback.
 
-To test the validity of an installed certificate, connect to https://127.0.0.1:6436.  Chrome or firefox will throw an error here for invalid certificates, or render a blank white page (with green lock icon) on success.  Currently, browsers have poor support for checking certificate validity over wss:// directly.
+To test the validity of an installed certificate, connect to https://127.0.0.1:6436.  Chrome or Firefox will throw an error here for invalid certificates, or render a blank white page (with green lock icon) on success.  Currently, browsers have poor support for checking certificate validity over wss:// directly.
 
 ![https://s3.amazonaws.com/uploads.hipchat.com/28703/497504/mgCvgqAAHYcA11A/Screenshot%202014-07-31%2011.39.20.png](https://s3.amazonaws.com/uploads.hipchat.com/28703/497504/mgCvgqAAHYcA11A/Screenshot%202014-07-31%2011.39.20.png)
 
@@ -112,8 +112,8 @@ the surface, each client has the following possible states:
 ### Hardware State Events
 
 In any of these scenarios, the device (or in future devices) also has state,
-and when any of it changes the client will recieve a 'deviceEvent' message.
-When a client is connected, it will recieve a single deviceEvent for each
+and when any of it changes the client will receive a 'deviceEvent' message.
+When a client is connected, it will receive a single deviceEvent for each
 device which is currently attached to the computer, regardless of if it
 is currently being used.
 
@@ -217,7 +217,7 @@ deviceEvent.
 #### deviceEvent
 
 state is actually a json hash containing information about the device that triggered the deviceEvent.
-The onus is on the client to determine which fields have changed, though it is garunteed that at least one
+The onus is on the client to determine which fields have changed, though it is guaranteed that at least one
 will have.
 
 ```
@@ -236,7 +236,7 @@ will have.
  Property  | Description
  --------  | -----------
  attached  | The physical connection of the device.  This is only ever false once, when disconnecting.
- id        | A leapd-session unique serially assigned identifier for the device.  These are not garunteed to be the same between sessions, but they will uniquely identify a particular device, even between disconnect events for as long as leapd is active.
+ id        | A leapd-session unique serially assigned identifier for the device.  These are not guaranteed to be the same between sessions, but they will uniquely identify a particular device, even between disconnect events for as long as leapd is active.
  streaming | True if the device is currently contributing frame data.
  type      | The type of the device.  Currently values will be one of "peripheral", "laptop", or "keyboard".
 
@@ -296,11 +296,11 @@ the identity of the hand
 
 #### direction: [3x float]
 
-euler angles of the hand
+Euler angles of the hand
 
 #### palmNormal: [3x float]
 
-euler angles of the palm
+Euler angles of the palm
 
 #### palmPosition: [3x float]
 
